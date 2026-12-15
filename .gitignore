@@ -24,3 +24,6 @@ frontend/test-results/
 .terraform/
 *.tfvars
 crash.log
+
+# Claves de Terraform (Neon/Render): nunca al repo
+terraformCredentials.txt
